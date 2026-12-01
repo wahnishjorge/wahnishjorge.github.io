@@ -62,7 +62,7 @@
       <nav class="links">
         <a href="https://github.com/wahnishjorge" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/jorge-wahnish-66979482/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:wahnish.jorge@gmail.com">Email</a>
+        <a href="mailto:wahnish.jorge@gmail.com" id="email-link" data-email="wahnish.jorge@gmail.com">Email</a>
       </nav>
     </div>
 
@@ -137,5 +137,28 @@
       <p>Images are included for easy reading, as these are projects I was involved in as a contractor in the past.</p>
     </div>
   </footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // mailto: does nothing for visitors without a desktop mail app (e.g. Gmail-in-browser users),
+    // so also copy the address and show it, then still try to open the mail app.
+    const emailLink = document.getElementById('email-link');
+    const toast = document.getElementById('toast');
+    let toastTimer;
+
+    function showToast(html) {
+      toast.innerHTML = html;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 4000);
+    }
+
+    emailLink.addEventListener('click', async () => {
+      const email = emailLink.dataset.email;
+      let copied = false;
+      try { await navigator.clipboard.writeText(email); copied = true; } catch (e) {}
+      showToast((copied ? '✔ Email copied: ' : 'Email: ') + '<strong>' + email + '</strong>');
+    });
+  </script>
 </body>
 </html>

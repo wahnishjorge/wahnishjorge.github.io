@@ -27,8 +27,9 @@ body {
 }
 
 .hero-bg, .slide { position: absolute; inset: 0; }
-/* Slideshow: 7 slides x 5s = 35s loop. Each slide is visible ~1/7 of the loop. */
-.hero-bg { --count: 7; --step: 5s; }
+/* Slideshow: 3 slides x 5s = 15s loop. Each slide is visible 1/3 of the loop.
+   If you change the number of slides, update --count AND the 33.3% / 40% keyframes below. */
+.hero-bg { --count: 3; --step: 5s; }
 .slide {
   background-size: cover;
   background-position: 70% center;
@@ -41,9 +42,9 @@ body {
 
 @keyframes fade {
   0%     { opacity: 0; transform: scale(1.04); }
-  2.5%   { opacity: 1; }
-  14.3%  { opacity: 1; }
-  17%    { opacity: 0; transform: scale(1.1); }
+  5%     { opacity: 1; }
+  33.3%  { opacity: 1; }
+  40%    { opacity: 0; transform: scale(1.1); }
   100%   { opacity: 0; transform: scale(1.1); }
 }
 

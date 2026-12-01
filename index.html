@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jorge Wahnish | Resume</title>
+  <meta name="description" content="Jorge Wahnish – Senior Software Engineer. Unity, C#, Unreal Engine, C++, UEFN and Verse. Fall Guys Creative Mode, Crown Jam.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <div class="hero-bg">
+      <!-- each slide shows for 5s; --i sets its turn. Add/remove slides and update --count in style.css -->
+      <div class="slide" style="--i:0; background-image:url('assets/fallguys.webp')"></div>
+      <div class="slide" style="--i:1; background-image:url('assets/crownjam.png')"></div>
+      <div class="slide" style="--i:2; background-image:url('assets/bejeweled.webp')"></div>
+      <div class="slide" style="--i:3; background-image:url('assets/solitairerush.png')"></div>
+      <div class="slide" style="--i:4; background-image:url('assets/catch21.png')"></div>
+      <div class="slide" style="--i:5; background-image:url('assets/skylink.webp')"></div>
+      <div class="slide" style="--i:6; background-image:url('assets/gameface.webp'); background-position: right center"></div>
+    </div>
+    <div class="hero-panel"></div>
+
+    <ul class="hero-words">
+      <li>BUILD</li><li>PLAY</li><li>SHIP</li><li>REPEAT</li>
+    </ul>
+
+    <div class="hero-content">
+      <h1>Jorge <span class="accent">Wahnish</span></h1>
+      <p class="role">SENIOR SOFTWARE ENGINEER</p>
+      <p class="tags">GAMES <span>•</span> LEVEL EDITORS <span>•</span> MULTIPLAYER <span>•</span> GAMEPLAY SYSTEMS</p>
+
+      <ul class="tech">
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" alt=""><span>Unity</span></li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unrealengine/unrealengine-original.svg" alt=""><span>Unreal Engine</span></li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-plain.svg" alt=""><span>C#</span></li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-plain.svg" alt=""><span>C++</span></li>
+        <li>
+          <svg class="verse" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M32 3 57 17.5v29L32 61 7 46.5v-29Z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M19 20h7l6 17 6-17h7L35.5 45h-7Z" fill="#fff"/>
+          </svg>
+          <span>Verse</span>
+        </li>
+      </ul>
+
+      <hr>
+
+      <div class="resume-row">
+        <svg class="doc" viewBox="0 0 48 60" aria-hidden="true">
+          <path d="M4 4h28l12 12v40H4Z" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M32 4v12h12M12 28h24M12 36h24M12 44h16" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <div class="resume-label">
+          <strong>RESUME</strong>
+          <small>LATEST VERSION</small>
+        </div>
+        <a class="btn" href="CV-WahnishJorge.pdf" download>Download PDF</a>
+      </div>
+
+      <nav class="links">
+        <a href="https://github.com/wahnishjorge" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/jorge-wahnish-66979482/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:wahnish.jorge@gmail.com">Email</a>
+      </nav>
+    </div>
+
+    <p class="signature">Making the game<br>fun to play<br><em>&amp; to build</em></p>
+  </header>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="projects">
+    <h2>Featured Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="assets/fallguys.webp" alt="Fall Guys key art">
+        <div class="card-body">
+          <h3>Fall Guys – Creative Mode</h3>
+          <p class="meta">Epic Games · Unity, C# · 2022 – 2025</p>
+          <p>Owned major Level Editor features (Object Overlapping, Rotation Controller, Trigger Zones) that became the most-used obstacles in community levels. Shipped on PS5, PS4 and Switch.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/crownjam.png" alt="Fall Guys Crown Jam key art">
+        <div class="card-body">
+          <h3>Crown Jam – Fortnite</h3>
+          <p class="meta">Epic Games · UEFN, Verse · 2025 – 2026</p>
+          <p>Custom bot behaviours for attacking, defending and passing, balanced to a 90% player win rate across 1.7M+ players, plus disconnect handling with bot backfill.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="collage">
+          <img class="big" src="assets/bejeweled.webp" alt="Bejeweled gameplay">
+          <img src="assets/catch21.png" alt="Catch 21 logo">
+          <img src="assets/solitairerush.png" alt="Solitaire Rush logo">
+        </div>
+        <div class="card-body">
+          <h3>GSN Games – WorldWinner</h3>
+          <p class="meta">GSN Games · Unity, C#, TypeScript · 2019 – 2021</p>
+          <p>Lead developer for Bejeweled, Catch 21 and Solitaire Rush, contributing to the company's highest monthly profit on record. Built a tool that validated 30,000+ solvable Solitaire Rush deals for cash-prize tournaments.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/skylink.webp" alt="SKY Link drone battle key art">
+        <div class="card-body">
+          <h3>SKY Link</h3>
+          <p class="meta">Odisi Games · Unreal Engine, C++ · 2017 – 2018</p>
+          <p>Core gameplay and UI for a multiplayer drone battle game: hitscan and projectile weapons, gadgets, automated turrets and UMG customisation menus.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/gameface.webp" alt="EA Game Face character">
+        <div class="card-body">
+          <h3>Game Face</h3>
+          <p class="meta">Electronic Arts · Unity WebGL, C# · 2015 – 2016</p>
+          <p>Primary developer of the WebGL character creator: EA API integration, facial sculpting and full appearance customisation for FIFA games and UFC 2.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= RESUME VIEWER ================= -->
+  <section class="viewer">
+    <object data="CV-WahnishJorge.pdf#view=FitH" type="application/pdf">
+      <p class="fallback">Your browser can't show the PDF here. <a href="CV-WahnishJorge.pdf">Open the resume</a>.</p>
+    </object>
+  </section>
+
+  <footer>
+    <p>© Jorge Wahnish · Game logos and artwork belong to their respective owners.</p>
+    <p class="companies">Epic Games, Mediatonic, WorldWinner, Odisi Games, Electronic Arts.</p>
+  </footer>
+</body>
+</html>
